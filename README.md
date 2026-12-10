@@ -1,16 +1,30 @@
-## Hi there 👋
+<div align="center">
+  <!-- dynamic typing effect 动态打字效果 -->
+  <a href="https://blog.sunguoqi.com/">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&width=435&lines=println(%22Hello%2C%20World%22);haohao&center=true&size=27" alt="Typing SVG" />
+  </a>
+  <!-- 小恐龙图片 -->
+  <image src="https://pic4.zhimg.com/v2-da3853cc1f373e9af570b7a8fe372da7_r.gif" align="center" alt="GIF" />
+</div>
 
-<!--
-**Rosetta1/Rosetta1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+  
+<h1 align="center">Hi there, I'm Rosetta 👋</h1>
+<h3 align="center">Crafting algorithms and exploring the limits of hardware security.</h3>
 
-Here are some ideas to get you started:
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Rosetta1&show_icons=true&theme=radical" alt="GitHub Stats" />
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**🛠 研究方向与工程实践**
+- 🔭 目前的研究重心在于 **强化学习 (RL)** 策略与 **侧信道分析 (SCA)** 领域的深度结合。
+- 💻 常用技术栈与工具：`Python`, `C++`, `PyTorch`, `CUDA`
+- ⚙️ 专注于使用 HDF5 处理海量特征矩阵，以及 $O(\log n)$ 级别的底层算法优化。
+- 📝 业余爱好：折腾 Hexo 静态博客架构与 Web 前端脚本。
+
+**🚀 核心技能徽章**
+<p align="left">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" />
+  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" />
+</p>
+
