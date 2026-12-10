@@ -1,6 +1,4 @@
 <div align="center">
-  
-  <a href="https://blog.sunguoqi.com/">
     <img src="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Bitcount+Grid+Double&weight=350&size=61&duration=2000&pause=900&background=000000&vCenter=true&random=true&width=1500&height=350&lines=To+the+one+reading+this+Prescript%EF%BC%9A;Open+the+next+door+with+your+right+hand;At+14%3A00%2C+drink+a+glass+of+water+;Look+at+the+ceiling.+Then+continue;Click+Rosetta's+profile;%23%24%25!%40%26*!%40%23*%24%24%26%23;Do+not+sit+in+the+first+chair+you+see" alt="Typing SVG" />
   </a>
   <!-- 小恐龙图片 -->
