@@ -1,7 +1,7 @@
 <div align="center">
   <!-- dynamic typing effect 动态打字效果 -->
   <a href="https://blog.sunguoqi.com/">
-    <img src="https://readme-typing-svg.demolab.com?font=Bitcount+Grid+Double&weight=350&size=26&duration=3000&pause=1000&background=000000&random=true&width=650&height=60&lines=To+the+one+reading+this+Prescript%EF%BC%9A;Open+the+next+door+with+your+hand.;Drink+a+glass+of+water.;Look+at+the+ceiling.+Then+continue.;Click+Rosetta's+profile.;%23%24%25!%40%26*!%40%23*%24%24%26%23" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Bitcount+Grid+Double&weight=300&size=40&duration=2000&pause=900&background=000000&random=true&width=800&height=75&lines=To+the+one+reading+this+Prescript%EF%BC%9A;Open+the+next+door+with+your+hand;Drink+a+glass+of+water;Look+at+the+ceiling.+Then+continue;Click+Rosetta's+profile;%23%24%25!%40%26*!%40%23*%24%24%26%23" alt="Typing SVG" />
   </a>
   <!-- 小恐龙图片 -->
   <image src="https://pic4.zhimg.com/v2-da3853cc1f373e9af570b7a8fe372da7_r.gif" align="center" alt="GIF" />
