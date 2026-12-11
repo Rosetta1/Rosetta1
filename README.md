@@ -26,6 +26,7 @@
 </p>
 
 ![Status](https://img.shields.io/badge/status-正在和%20SCA%20搏斗-red)
+![GitHub stats](https://stats-svg.vercel.app/api/github-status?username=Rosetta1)
 
  <!-- 食指指令 -->
 <h1 align="left">Here is an index prescript</h1>
