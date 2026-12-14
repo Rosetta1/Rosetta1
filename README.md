@@ -8,9 +8,6 @@
 <h1 align="center">Hi there, I'm Rosetta 👋</h1>
 <h3 align="center">Crafting algorithms and exploring the limits of hardware security.</h3>
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Rosetta1&show_icons=true&theme=radical" alt="GitHub Stats" />
-</p>
 
 **🛠 研究方向与工程实践**
 - 🔭 目前的研究重心在于 **强化学习 (RL)** 策略与 **侧信道分析 (SCA)** 领域的深度结合。
